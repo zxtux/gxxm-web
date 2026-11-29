@@ -9,6 +9,7 @@
                 <img src="picture/login_w.png" class="w-460px h-100px" /> -->
                 <div class="bg-[#fff] h-500px w-500px rounded-20px shadow">
                     <div
+                        v-if="showExpertEntry"
                         class="float-right flex items-center bg-[#FFFAE8] p-10px rounded-20px"
                         @click="jump"
                     >
@@ -74,6 +75,7 @@ export default {
             university: '',
             college: '',
             grade: '',
+            showExpertEntry: false,
             backgroundImgUrl: './picture/login_bg.png'
         };
     },

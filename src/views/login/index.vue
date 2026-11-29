@@ -8,7 +8,10 @@
                 <img src="picture/login_name.png" class="w-180px h-50px mb--90px mt-80px" />
                 <img src="picture/login_w.png" class="w-460px h-100px" />
                 <div class="bg-[#fff] h-300px w-500px rounded-20px shadow">
-                    <div class="float-right flex items-center bg-[#FFFAE8] p-10px rounded-20px">
+                    <div
+                        v-if="showExpertEntry"
+                        class="float-right flex items-center bg-[#FFFAE8] p-10px rounded-20px"
+                    >
                         <img src="picture/expert.png" class="w-20px h-20px" />
                         <div class="text-size-16px color-[#F18E00] font-bold" @click="zjlogin()">
                             专家入口
@@ -77,6 +80,7 @@ export default {
             password: '',
             ticket: '',
             showTip: false,
+            showExpertEntry: false,
             ilabLoginHref: 'http://www.ilab-x.com/login', // ?ref=%2Fdetails%2Fv5%3Fid%3D7033%26isView%3Dtrue
             backgroundImgUrl: './picture/login_bg.png'
         };
