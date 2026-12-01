@@ -75,7 +75,7 @@ export default {
             university: '',
             college: '',
             grade: '',
-            showExpertEntry: false,
+            showExpertEntry: !!(window.globalData && window.globalData.showExpertEntry),
             backgroundImgUrl: './picture/login_bg.png'
         };
     },

@@ -1,5 +1,7 @@
 window.globalData = {
     platform: 'GJPT', //国家平台：GJPT  扬州大学：YZDX   西安理工：XALG
+    // 登录页、注册页是否显示「专家入口」
+    showExpertEntry: false,
     // 项目名称
     title: '针灸虚拟仿真实验',
     // 主题

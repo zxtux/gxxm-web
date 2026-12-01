@@ -80,7 +80,7 @@ export default {
             password: '',
             ticket: '',
             showTip: false,
-            showExpertEntry: false,
+            showExpertEntry: !!(window.globalData && window.globalData.showExpertEntry),
             ilabLoginHref: 'http://www.ilab-x.com/login', // ?ref=%2Fdetails%2Fv5%3Fid%3D7033%26isView%3Dtrue
             backgroundImgUrl: './picture/login_bg.png'
         };
